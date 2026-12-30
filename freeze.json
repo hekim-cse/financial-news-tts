@@ -1,0 +1,776 @@
+{
+  "01": {
+    "normalized": "코스피는 십이 포인트 올랐습니다.",
+    "fields": [
+      {
+        "start": 5,
+        "end": 10,
+        "raw": "12포인트",
+        "sign": "",
+        "value": "12",
+        "unit": "포인트",
+        "spoken": "십이 포인트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "02": {
+    "normalized": "외국인은 삼백오십억 원어치를 순매수했습니다.",
+    "fields": [
+      {
+        "start": 5,
+        "end": 10,
+        "raw": "350억원",
+        "sign": "",
+        "value": "350",
+        "unit": "억원",
+        "spoken": "삼백오십억 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "03": {
+    "normalized": "거래량은 천이백오십만 주를 기록했습니다.",
+    "fields": [
+      {
+        "start": 5,
+        "end": 13,
+        "raw": "1,250만 주",
+        "sign": "",
+        "value": "1250",
+        "unit": "만 주",
+        "spoken": "천이백오십만 주"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "04": {
+    "normalized": "종가는 칠만이천오백 원입니다.",
+    "fields": [
+      {
+        "start": 4,
+        "end": 11,
+        "raw": "72,500원",
+        "sign": "",
+        "value": "72500",
+        "unit": "원",
+        "spoken": "칠만이천오백 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "05": {
+    "normalized": "코스피는 이천육백오십 점 삼이에 마감했습니다.",
+    "fields": [
+      {
+        "start": 5,
+        "end": 13,
+        "raw": "2,650.32",
+        "sign": "",
+        "value": "2650.32",
+        "unit": "",
+        "spoken": "이천육백오십 점 삼이"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "06": {
+    "normalized": "달러 원 환율은 천삼백오십 점 이영 원입니다.",
+    "fields": [
+      {
+        "start": 9,
+        "end": 18,
+        "raw": "1,350.20원",
+        "sign": "",
+        "value": "1350.20",
+        "unit": "원",
+        "spoken": "천삼백오십 점 이영 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "07": {
+    "normalized": "엔화는 백엔당 구백이십오 점 영칠 원에 거래됐습니다.",
+    "fields": [
+      {
+        "start": 4,
+        "end": 8,
+        "raw": "100엔",
+        "sign": "",
+        "value": "100",
+        "unit": "엔",
+        "spoken": "백엔"
+      },
+      {
+        "start": 10,
+        "end": 17,
+        "raw": "925.07원",
+        "sign": "",
+        "value": "925.07",
+        "unit": "원",
+        "spoken": "구백이십오 점 영칠 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "08": {
+    "normalized": "유로당 환율은 일 점 영팔오육 달러입니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 16,
+        "raw": "1.0856달러",
+        "sign": "",
+        "value": "1.0856",
+        "unit": "달러",
+        "spoken": "일 점 영팔오육 달러"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "09": {
+    "normalized": "기준금리를 영 점 이오 퍼센트포인트 인하했습니다.",
+    "fields": [
+      {
+        "start": 6,
+        "end": 12,
+        "raw": "0.25%p",
+        "sign": "",
+        "value": "0.25",
+        "unit": "%p",
+        "spoken": "영 점 이오 퍼센트포인트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "10": {
+    "normalized": "국고채 삼년물 금리는 오 비피 올랐습니다.",
+    "fields": [
+      {
+        "start": 4,
+        "end": 7,
+        "raw": "3년물",
+        "sign": "",
+        "value": "3",
+        "unit": "년물",
+        "spoken": "삼년물"
+      },
+      {
+        "start": 12,
+        "end": 15,
+        "raw": "5bp",
+        "sign": "",
+        "value": "5",
+        "unit": "bp",
+        "spoken": "오 비피"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "11": {
+    "normalized": "두 채권의 금리 차는 십이 점 오 비피입니다.",
+    "fields": [
+      {
+        "start": 12,
+        "end": 18,
+        "raw": "12.5bp",
+        "sign": "",
+        "value": "12.5",
+        "unit": "bp",
+        "spoken": "십이 점 오 비피"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "12": {
+    "normalized": "예금 금리는 연 삼 점 영오 퍼센트입니다.",
+    "fields": [
+      {
+        "start": 9,
+        "end": 14,
+        "raw": "3.05%",
+        "sign": "",
+        "value": "3.05",
+        "unit": "%",
+        "spoken": "삼 점 영오 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "13": {
+    "normalized": "펀드의 월간 수익률은 마이너스 일 점 이오 퍼센트입니다.",
+    "fields": [
+      {
+        "start": 12,
+        "end": 18,
+        "raw": "-1.25%",
+        "sign": "-",
+        "value": "1.25",
+        "unit": "%",
+        "spoken": "마이너스 일 점 이오 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "14": {
+    "normalized": "오늘 등락률은 플러스 영 점 영팔 퍼센트입니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 14,
+        "raw": "+0.08%",
+        "sign": "+",
+        "value": "0.08",
+        "unit": "%",
+        "spoken": "플러스 영 점 영팔 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "15": {
+    "normalized": "예상 성장률은 이 점 일에서 이 점 사 퍼센트입니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 11,
+        "raw": "2.1",
+        "sign": "",
+        "value": "2.1",
+        "unit": "",
+        "spoken": "이 점 일"
+      },
+      {
+        "start": 12,
+        "end": 16,
+        "raw": "2.4%",
+        "sign": "",
+        "value": "2.4",
+        "unit": "%",
+        "spoken": "이 점 사 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "16": {
+    "normalized": "물가 상승률 전망치의 오차 범위는 플러스마이너스 영 점 삼 퍼센트포인트입니다.",
+    "fields": [
+      {
+        "start": 19,
+        "end": 25,
+        "raw": "±0.3%p",
+        "sign": "±",
+        "value": "0.3",
+        "unit": "%p",
+        "spoken": "플러스마이너스 영 점 삼 퍼센트포인트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "17": {
+    "normalized": "미국 에스앤피 오백 지수는 영 점 육 퍼센트 내렸습니다.",
+    "fields": [
+      {
+        "start": 7,
+        "end": 10,
+        "raw": "500",
+        "sign": "",
+        "value": "500",
+        "unit": "",
+        "spoken": "오백"
+      },
+      {
+        "start": 15,
+        "end": 19,
+        "raw": "0.6%",
+        "sign": "",
+        "value": "0.6",
+        "unit": "%",
+        "spoken": "영 점 육 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "18": {
+    "normalized": "미국의 삼분기 지디피는 이 점 팔 퍼센트 증가했습니다.",
+    "fields": [
+      {
+        "start": 4,
+        "end": 7,
+        "raw": "3분기",
+        "sign": "",
+        "value": "3",
+        "unit": "분기",
+        "spoken": "삼분기"
+      },
+      {
+        "start": 13,
+        "end": 17,
+        "raw": "2.8%",
+        "sign": "",
+        "value": "2.8",
+        "unit": "%",
+        "spoken": "이 점 팔 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "19": {
+    "normalized": "오전 아홉 시 오 분 현재 거래대금은 이조 원입니다.",
+    "fields": [
+      {
+        "start": 3,
+        "end": 5,
+        "raw": "9시",
+        "sign": "",
+        "value": "9",
+        "unit": "시",
+        "spoken": "아홉 시"
+      },
+      {
+        "start": 6,
+        "end": 9,
+        "raw": "05분",
+        "sign": "",
+        "value": "05",
+        "unit": "분",
+        "spoken": "오 분"
+      },
+      {
+        "start": 19,
+        "end": 22,
+        "raw": "2조원",
+        "sign": "",
+        "value": "2",
+        "unit": "조원",
+        "spoken": "이조 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "20": {
+    "normalized": "채권 만기일은 이천이십칠년 유월 십일입니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 13,
+        "raw": "2027년",
+        "sign": "",
+        "value": "2027",
+        "unit": "년",
+        "spoken": "이천이십칠년"
+      },
+      {
+        "start": 14,
+        "end": 16,
+        "raw": "6월",
+        "sign": "",
+        "value": "6",
+        "unit": "월",
+        "spoken": "유월"
+      },
+      {
+        "start": 17,
+        "end": 20,
+        "raw": "10일",
+        "sign": "",
+        "value": "10",
+        "unit": "일",
+        "spoken": "십일"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "21": {
+    "normalized": "코스피는 일 점 이 퍼센트 올랐고 코스닥은 영 점 팔 퍼센트 내렸습니다.",
+    "fields": [
+      {
+        "start": 5,
+        "end": 9,
+        "raw": "1.2%",
+        "sign": "",
+        "value": "1.2",
+        "unit": "%",
+        "spoken": "일 점 이 퍼센트"
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "raw": "0.8%",
+        "sign": "",
+        "value": "0.8",
+        "unit": "%",
+        "spoken": "영 점 팔 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "22": {
+    "normalized": "매출은 삼조 이천사백억 원, 영업이익은 팔백오십억 원입니다.",
+    "fields": [
+      {
+        "start": 4,
+        "end": 6,
+        "raw": "3조",
+        "sign": "",
+        "value": "3",
+        "unit": "조",
+        "spoken": "삼조"
+      },
+      {
+        "start": 7,
+        "end": 14,
+        "raw": "2,400억원",
+        "sign": "",
+        "value": "2400",
+        "unit": "억원",
+        "spoken": "이천사백억 원"
+      },
+      {
+        "start": 22,
+        "end": 27,
+        "raw": "850억원",
+        "sign": "",
+        "value": "850",
+        "unit": "억원",
+        "spoken": "팔백오십억 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "23": {
+    "normalized": "달러 원 환율은 삼 점 오 원 내린 천삼백오십 점 이영 원에 마감했습니다.",
+    "fields": [
+      {
+        "start": 9,
+        "end": 13,
+        "raw": "3.5원",
+        "sign": "",
+        "value": "3.5",
+        "unit": "원",
+        "spoken": "삼 점 오 원"
+      },
+      {
+        "start": 17,
+        "end": 26,
+        "raw": "1,350.20원",
+        "sign": "",
+        "value": "1350.20",
+        "unit": "원",
+        "spoken": "천삼백오십 점 이영 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "24": {
+    "normalized": "국고채 십년물 금리는 이 비피 하락한 연 삼 점 일오 퍼센트입니다.",
+    "fields": [
+      {
+        "start": 4,
+        "end": 8,
+        "raw": "10년물",
+        "sign": "",
+        "value": "10",
+        "unit": "년물",
+        "spoken": "십년물"
+      },
+      {
+        "start": 13,
+        "end": 16,
+        "raw": "2bp",
+        "sign": "",
+        "value": "2",
+        "unit": "bp",
+        "spoken": "이 비피"
+      },
+      {
+        "start": 23,
+        "end": 28,
+        "raw": "3.15%",
+        "sign": "",
+        "value": "3.15",
+        "unit": "%",
+        "spoken": "삼 점 일오 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "25": {
+    "normalized": "주당 배당금은 천이백오십 원입니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 14,
+        "raw": "1,250원",
+        "sign": "",
+        "value": "1250",
+        "unit": "원",
+        "spoken": "천이백오십 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "26": {
+    "normalized": "거래대금은 팔조 육백억 원입니다.",
+    "fields": [
+      {
+        "start": 6,
+        "end": 8,
+        "raw": "8조",
+        "sign": "",
+        "value": "8",
+        "unit": "조",
+        "spoken": "팔조"
+      },
+      {
+        "start": 9,
+        "end": 14,
+        "raw": "600억원",
+        "sign": "",
+        "value": "600",
+        "unit": "억원",
+        "spoken": "육백억 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "27": {
+    "normalized": "달러 원 환율은 천사백이 점 영오 원입니다.",
+    "fields": [
+      {
+        "start": 9,
+        "end": 18,
+        "raw": "1,402.05원",
+        "sign": "",
+        "value": "1402.05",
+        "unit": "원",
+        "spoken": "천사백이 점 영오 원"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "28": {
+    "normalized": "유로당 환율은 일 점 영구영이 달러입니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 16,
+        "raw": "1.0902달러",
+        "sign": "",
+        "value": "1.0902",
+        "unit": "달러",
+        "spoken": "일 점 영구영이 달러"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "29": {
+    "normalized": "대출 금리를 영 점 일오 퍼센트포인트 올렸습니다.",
+    "fields": [
+      {
+        "start": 7,
+        "end": 13,
+        "raw": "0.15%p",
+        "sign": "",
+        "value": "0.15",
+        "unit": "%p",
+        "spoken": "영 점 일오 퍼센트포인트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "30": {
+    "normalized": "회사채 금리는 칠 점 오 비피 내렸습니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 13,
+        "raw": "7.5bp",
+        "sign": "",
+        "value": "7.5",
+        "unit": "bp",
+        "spoken": "칠 점 오 비피"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "31": {
+    "normalized": "예상 오차는 플러스마이너스 영 점 영오 퍼센트포인트입니다.",
+    "fields": [
+      {
+        "start": 7,
+        "end": 14,
+        "raw": "±0.05%p",
+        "sign": "±",
+        "value": "0.05",
+        "unit": "%p",
+        "spoken": "플러스마이너스 영 점 영오 퍼센트포인트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "32": {
+    "normalized": "주간 수익률은 마이너스 영 점 영사 퍼센트입니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 14,
+        "raw": "-0.04%",
+        "sign": "-",
+        "value": "0.04",
+        "unit": "%",
+        "spoken": "마이너스 영 점 영사 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "33": {
+    "normalized": "오후 두 시 삼십 분 기준 거래량은 사십오만 주입니다.",
+    "fields": [
+      {
+        "start": 3,
+        "end": 5,
+        "raw": "2시",
+        "sign": "",
+        "value": "2",
+        "unit": "시",
+        "spoken": "두 시"
+      },
+      {
+        "start": 6,
+        "end": 9,
+        "raw": "30분",
+        "sign": "",
+        "value": "30",
+        "unit": "분",
+        "spoken": "삼십 분"
+      },
+      {
+        "start": 18,
+        "end": 23,
+        "raw": "45만 주",
+        "sign": "",
+        "value": "45",
+        "unit": "만 주",
+        "spoken": "사십오만 주"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "34": {
+    "normalized": "채권 발행일은 이천이십팔년 시월 이일입니다.",
+    "fields": [
+      {
+        "start": 8,
+        "end": 13,
+        "raw": "2028년",
+        "sign": "",
+        "value": "2028",
+        "unit": "년",
+        "spoken": "이천이십팔년"
+      },
+      {
+        "start": 14,
+        "end": 17,
+        "raw": "10월",
+        "sign": "",
+        "value": "10",
+        "unit": "월",
+        "spoken": "시월"
+      },
+      {
+        "start": 18,
+        "end": 20,
+        "raw": "2일",
+        "sign": "",
+        "value": "2",
+        "unit": "일",
+        "spoken": "이일"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "35": {
+    "normalized": "영업이익률은 영 점 오 퍼센트포인트 오른 칠 점 이 퍼센트입니다.",
+    "fields": [
+      {
+        "start": 7,
+        "end": 12,
+        "raw": "0.5%p",
+        "sign": "",
+        "value": "0.5",
+        "unit": "%p",
+        "spoken": "영 점 오 퍼센트포인트"
+      },
+      {
+        "start": 16,
+        "end": 20,
+        "raw": "7.2%",
+        "sign": "",
+        "value": "7.2",
+        "unit": "%",
+        "spoken": "칠 점 이 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  },
+  "36": {
+    "normalized": "코스피는 영 점 삼 퍼센트 내렸고 코스닥은 일 점 사 퍼센트 올랐습니다.",
+    "fields": [
+      {
+        "start": 5,
+        "end": 9,
+        "raw": "0.3%",
+        "sign": "",
+        "value": "0.3",
+        "unit": "%",
+        "spoken": "영 점 삼 퍼센트"
+      },
+      {
+        "start": 19,
+        "end": 23,
+        "raw": "1.4%",
+        "sign": "",
+        "value": "1.4",
+        "unit": "%",
+        "spoken": "일 점 사 퍼센트"
+      }
+    ],
+    "issues": [],
+    "status": "ok"
+  }
+}
